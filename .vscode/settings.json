@@ -1,0 +1,11 @@
+{
+  "python.analysis.typeCheckingMode": "off",
+  "python.analysis.diagnosticSeverityOverrides": {
+    "reportArgumentType": "none",
+    "reportGeneralTypeIssues": "none",
+    "reportReturnType": "none",
+    "reportAssignmentType": "none",
+    "reportAttributeAccessIssue": "none",
+    "reportMissingImports": "none"
+  }
+}
